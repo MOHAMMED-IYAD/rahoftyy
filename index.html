@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100d0f">
+  <meta name="description" content="A little universe made for Rahaf.">
+  <title>RAHAF — I Love You for Being You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home">R<span>.</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#intro" data-i18n="nav_about">The idea</a>
+      <a href="#awards" data-i18n="nav_awards">Awards</a>
+      <a href="#story" data-i18n="nav_story">Our story</a>
+      <a href="#letter" data-i18n="nav_letter">The letter</a>
+    </nav>
+    <div class="header-actions">
+      <button class="language-switch" id="languageToggle" aria-label="Switch language">عربي</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="progress-track"><span id="readingProgress"></span></div>
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="#intro" data-i18n="nav_about">The idea</a><a href="#awards" data-i18n="nav_awards">Awards</a>
+    <a href="#story" data-i18n="nav_story">Our story</a><a href="#letter" data-i18n="nav_letter">The letter</a>
+  </nav>
+
+  <main>
+    <section class="hero section-screen" id="home">
+      <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow" data-i18n="hero_eyebrow">A LITTLE SOMETHING, JUST FOR YOU</p>
+        <p class="hero-kicker">2026 <span>✦</span> 2027</p>
+        <h1>RAHAF<span class="hero-dot">.</span></h1>
+        <p class="hero-subtitle" data-i18n="hero_subtitle">The Art of Being You</p>
+        <p class="hero-placeholder" data-i18n="hero_hint">هالموقع عملته عشان احاول اوصلك شويه من حبي الك وغلاوتك عندي</p>
+        <a class="primary-button" href="#intro"><span data-i18n="hero_button">Enter your little universe</span><span>↗</span></a>
+      </div>
+      <div class="scroll-cue"><span></span><small data-i18n="scroll">SCROLL TO EXPLORE</small></div>
+      <div class="hero-stamp">MADE WITH<br>INTENTION <span>♡</span></div><button class="cipher-letter" data-char="ب" data-id="1" aria-label="Hidden letter">ب</button>
+    </section>
+
+    <section class="section intro-section" id="intro">
+      <div class="section-index">01 / 12</div>
+      <div class="section-heading reveal"><p class="eyebrow" data-i18n="intro_eyebrow">A NOTE BEFORE WE BEGIN</p><h2 data-i18n="intro_title">A Little Introduction</h2></div>
+      <div class="intro-card reveal">
+        <span class="quote-mark">“</span>
+        <p class="placeholder-copy" data-i18n="intro_placeholder">حبيت اعمل هالموقع عشانك مميزه وبتهميني كتيير وعشان دخولك لحياتي غير اشياء كتير وخلاها احلى وخلى الها طعم وفي سبب عشانه اعيش وعشان اجمع شويه ذكريات وتفاصيل بينا من 2026</p>
+        <span class="signature">— <span data-i18n="your_name">Your name</span></span>
+      </div>
+    </section>
+
+    <section class="section awards-section" id="awards">
+      <div class="section-index">02 / 12</div>
+      <div class="section-heading reveal"><p class="eyebrow" data-i18n="awards_eyebrow">THE MOST IMPORTANT CEREMONY OF THE YEAR</p><h2 data-i18n="awards_title">The 2026 Awards</h2><p class="section-description" data-i18n="awards_desc">A few very serious awards for a very special person.</p></div>
+      <div class="award-grid">
+        <article class="award-card reveal"><span class="award-number">01</span><span class="award-icon">✧</span><p class="award-label" data-i18n="award1_label">THE EYES AWARD</p><h3 data-i18n="award1_title">Most unforgettable eyes</h3><p class="placeholder-copy" data-i18n="award1_text">احلى عيون في الكون مش بس 2026 عيونك بيذوبوني وبرتاح وبتطمن لما اشوفهم وقد ما اوصف جمالهم مش هقدر بس هقول انهم بيجننو عشانهم عيونك انتي</p></article>
+        <article class="award-card reveal"><span class="award-number">02</span><span class="award-icon">♡</span><p class="award-label" data-i18n="award2_label">THE LAUGH AWARD</p><h3 data-i18n="award2_title">The sweetest laugh</h3><p class="placeholder-copy" data-i18n="award2_text">I would give anything to hear and see it. No matter what happens, keep smiling; your laugh is irreplaceable.</p></article>
+        <article class="award-card reveal"><span class="award-number">03</span><span class="award-icon">✦</span><p class="award-label" data-i18n="award3_label">THE NOTIFICATION AWARD</p><h3 data-i18n="award3_title">The best notification</h3><p class="placeholder-copy" data-i18n="award3_text">Getting a notification from you feels wonderful. But when I think it is you and it turns out to be someone else, that is disappointing.</p></article>
+        <article class="award-card reveal"><span class="award-number">04</span><span class="award-icon">❋</span><p class="award-label" data-i18n="award4_label">THE VOICE AWARD</p><h3 data-i18n="award4_title">The voice I never get tired of</h3><p class="placeholder-copy" data-i18n="award4_text">Your voice is the one I wish I could hear saying good morning and spend the whole day listening to. I hope that day comes.</p></article>
+      </div><button class="cipher-letter" data-char="ح" data-id="2" aria-label="Hidden letter">ح</button>
+    </section>
+
+    <section class="section details-section" id="details">
+      <div class="section-index">03 / 12</div>
+      <div class="section-heading reveal"><p class="eyebrow" data-i18n="details_eyebrow">IT'S THE LITTLE THINGS</p><h2 data-i18n="details_title">The Details I Adore</h2><p class="section-description" data-i18n="details_desc">شويه تفاصيل فيكي بحبها وبعشقها.</p></div>
+      <div class="detail-grid">
+        <button class="detail-card reveal" data-detail="eyes"><span class="detail-visual visual-eyes">✧</span><span class="detail-title" data-i18n="detail_eyes">Your eyes</span><span class="detail-open" data-i18n="tap_reveal">Tap to reveal ↗</span></button>
+        <button class="detail-card reveal" data-detail="smile"><span class="detail-visual visual-smile">♡</span><span class="detail-title" data-i18n="detail_smile">Your smile</span><span class="detail-open" data-i18n="tap_reveal">Tap to reveal ↗</span></button>
+        <button class="detail-card reveal" data-detail="voice"><span class="detail-visual visual-voice">〰</span><span class="detail-title" data-i18n="detail_voice">Your voice</span><span class="detail-open" data-i18n="tap_reveal">Tap to reveal ↗</span></button>
+        <button class="detail-card reveal" data-detail="ways"><span class="detail-visual visual-ways">✦</span><span class="detail-title" data-i18n="detail_ways">Your little ways</span><span class="detail-open" data-i18n="tap_reveal">Tap to reveal ↗</span></button>
+      </div>
+    </section>
+
+    <section class="section secret-section" id="secret">
+      <div class="section-index">04 / 12</div>
+      <div class="section-heading reveal"><p class="eyebrow" data-i18n="secret_eyebrow">RESTRICTED ACCESS</p><h2 data-i18n="secret_title">The Secret File</h2><p class="section-description" data-i18n="secret_desc">تقرير سري للغاية عن المتهمة.</p></div>
+      <div class="file-card reveal">
+        <div class="file-top"><span>RHF–2026 / CONFIDENTIAL</span><span class="file-stamp" data-i18n="classified">CLASSIFIED</span></div>
+        <div class="file-main"><p class="file-label" data-i18n="subject">SUBJECT</p><h3>RAHAF</h3><p class="file-label" data-i18n="known_for">KNOWN FOR</p><p class="placeholder-copy" data-i18n="file_known">طيبه حنونه قلبها طيب بتحب من قلبها ما بتقدر تاذي حد فاهمه واعيه واهم اشي حلووووه واحلى وحده</p><div class="file-divider"></div><p class="file-label" data-i18n="final_verdict">FINAL VERDICT</p><h4 data-i18n="verdict">Guilty of stealing my heart.</h4><p class="placeholder-copy" data-i18n="file_verdict">قررت انه عقابها هيكون انه هتصير مرتي عشان اقدر اعفو عنها (صح ممنوع الاعتراض على القرار)</p></div>
+        
+        
+      </div>
+    </section>
+
+    <section class="section universe-section" id="universe">
+      <div class="section-index">05 / 12</div>
+      <div class="section-heading reveal"><p class="eyebrow" data-i18n="universe_eyebrow">A SKY FULL OF LITTLE NOTES</p><h2 data-i18n="universe_title">Our Little Universe</h2><p class="section-description" data-i18n="universe_desc">Choose a star. There's a little note hidden inside.</p></div>
+      <div class="universe-box reveal">
+        <div class="universe-stars">
+          <button class="star star-one" data-note="star1" aria-label="Open star one">✦</button><button class="star star-two" data-note="star2" aria-label="Open star two">✧</button><button class="star star-three" data-note="star3" aria-label="Open star three">✦</button><button class="star star-four" data-note="star4" aria-label="Open star four">✧</button><button class="star star-five" data-note="star5" aria-label="Open star five">✦</button><span class="planet">R</span>
+        </div>
+        <p class="universe-hint" data-i18n="universe_hint">اختاري نجمة وشوفي شو مخبّيلك.</p>
+      </div>
+    </section>
+
+    <section class="section story-section" id="story">
+      <div class="section-index">06 / 12</div>
+      <div class="section-heading reveal"><p class="eyebrow" data-i18n="story_eyebrow">HOW IT ALL STARTED</p><h2 data-i18n="story_title">Our Story, Our Moments</h2><p class="section-description" data-i18n="story_desc">A few dates that became more than just dates.</p></div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><span class="timeline-dot"></span><p class="timeline-date">08 JUL 2026</p><h3 data-i18n="story0_title">The first message</h3><p class="placeholder-copy" data-i18n="story0_text">اول رساله بينا وما كنا عارفين بعض لسه بس الاشي الوحيد الي كنت عارفه اني بحبكك وكتير</p></article>
+        <article class="timeline-item reveal"><span class="timeline-dot"></span><p class="timeline-date">07 NOV 2026</p><h3 data-i18n="story1_title">The first conversation</h3><p class="placeholder-copy" data-i18n="story1_text">يومها مكنتش مستوعب انك رديتي وكنت مبسوط اني اطمنت عليكي</p></article>
+        <article class="timeline-item reveal"><span class="timeline-dot"></span><p class="timeline-date">05 DEC 2026 · 02:01</p><h3 data-i18n="story2_title">The first “I love you”</h3><p class="placeholder-copy" data-i18n="story2_text">أول اعتراف وأول مرة قلتي فيها بحبك.</p></article>
+        <article class="timeline-item reveal"><span class="timeline-dot"></span><p class="timeline-date">06 DEC 2026 · 05:56</p><h3 data-i18n="story3_title">The first time I heard your voice</h3><p class="placeholder-copy" data-i18n="story3_text">كنت متوتر بس اكتشتف انه صوتك احلى من ما كنت متخيل بكتيير كنت بحبه قبل ما اسمعه ولما سمعته ادمنته</p></article>
+        <article class="timeline-item reveal"><span class="timeline-dot"></span><p class="timeline-date" data-i18n="story4_date">A DAY TO REMEMBER</p><h3 data-i18n="story4_title">Our first little outing</h3><p class="placeholder-copy" data-i18n="story4_text">كنت متوتر كتير بس اول ما شفتك ارتحت لحد هلقيت مش مستوعب اني شفتك وسمعت قصصك بصوتك وشفت عيونك قدامي وشفت ضحكتك وسمعتها وكنت اتمنى امشي معك بيوم واتحقق هاليوم وكان احلى بكتيير من ما كنت متخيل</p></article>
+      </div>
+    </section>
+
+    <section class="section eyes-section" id="through-eyes">
+      <div class="section-index">07 / 12</div>
+      <div class="eyes-layout">
+        <div class="eyes-copy reveal"><p class="eyebrow" data-i18n="eyes_eyebrow">A DIFFERENT POINT OF VIEW</p><h2 data-i18n="eyes_title">If You Could See Yourself Through My Eyes</h2><p class="placeholder-copy" data-i18n="eyes_placeholder">بشوفك احلى بنت بالكون وفعلا انتي هيك عيونك ولا ضحكتك ولا طريقتك بالحكي ولا صوتك ولا خدودك ولا ملامحك كلك عبعضك بتجنني وبعشقك كلك بس داخلك برضه حلو وكتيير شخصيتك مشاعرك قلبك تفكيرك مبادئك كل اشي بحبه يمكن بتشوفي حالك حلوه بس انا بشوفك اكتر من هيك انا بعشق كل تفاصيلك حتى اصغرهم بحبككك</p><span class="eyes-signature" data-i18n="eyes_signature">That's how I see you.</span></div>
+        <div class="eyes-art reveal"><div class="eyes-ring"></div><span>♡</span><small>THE WAY I SEE YOU</small></div>
+      </div>
+    </section>
+
+    <section class="section surprises-section" id="surprises">
+      <div class="section-index">08 / 12</div>
+      <div class="section-heading reveal"><p class="eyebrow" data-i18n="surprises_eyebrow">DON'T JUST LOOK — EXPLORE</p><h2 data-i18n="surprises_title">Little Interactive Surprises</h2><p class="section-description" data-i18n="surprises_desc">افتحي المفاجآت وحدة وحدة، وفي سر أخير مستنيكي.</p></div>
+      <div class="surprise-grid">
+        <button class="surprise-tile reveal" data-surprise="letter1"><span>✉</span><b data-i18n="surprise1">رسالة من قلبي</b><small>01</small></button>
+        <button class="surprise-tile reveal" data-surprise="letter2"><span>✉</span><b data-i18n="surprise2">لو رجع فينا الزمن</b><small>02</small></button>
+        <button class="surprise-tile reveal" data-surprise="letter3"><span>✉</span><b data-i18n="surprise3">اعتراف سرّي</b><small>03</small></button>
+        <button class="surprise-tile reveal" data-surprise="letter4"><span>✉</span><b data-i18n="surprise4">ذكرى مخبّاية</b><small>04</small></button>
+        <button class="surprise-tile reveal" data-surprise="letter5"><span>✉</span><b data-i18n="surprise5">من المستقبل</b><small>05</small></button>
+        <button class="surprise-tile reveal" data-surprise="letter6"><span>✉</span><b data-i18n="letter6">الرسالة الأخيرة</b><small>06</small></button>
+      </div>
+    </section>
+
+    <section class="section wishes-section" id="wishes">
+      <div class="section-index">09 / 12</div>
+      <div class="section-heading reveal"><p class="eyebrow" data-i18n="wishes_eyebrow">A FEW THINGS I HOPE FOR</p><h2 data-i18n="wishes_title">Things I Wish for Us</h2></div>
+      <div class="wish-grid">
+        <div class="wish-card reveal"><span>01</span><p data-i18n="wish1">بتمنى ما نتفرق يوم ونضل مع بعض ولبعض ولا تفرقنا ظروف او كبرياء او مسافات</p></div>
+        <div class="wish-card reveal"><span>02</span><p data-i18n="wish2">بتمنى ما يجي يوم وننام واحنا زعلانين من بعض او فتره زعلنا تطول</p></div>
+        <div class="wish-card reveal"><span>03</span><p data-i18n="wish3">بتمنى تكون كل سنينا ضحك وراحه ونضل جمب بعض بالايام المره قبل الحلوه</p></div>
+        <div class="wish-card reveal"><span>04</span><p data-i18n="wish4">بتمنى تعدي هالسنين على خير وما يصير اي اشي او نتفرق لحد ما نتجوز ونرتاح</p></div>
+        <div class="wish-card reveal"><span>05</span><p data-i18n="wish5">بتمنى يعدي توجيهي على خير واحنا التنين نجيب 99 ونفرح عشان نرتاح</p></div>
+        <div class="wish-card reveal"><span>06</span><p data-i18n="wish6">بتمنى ما تتعبي بيوم ولا يصير اشي يضايقك وكل ايامك يكونو ضحك عشان بتستاهلي تضحكي</p></div>
+        <div class="wish-card reveal"><span>07</span><p data-i18n="wish7">بتمنى ما يجي يوم ويقل حبنا لبعض او نتغير على بعض او نمل من بعض</p></div>
+        <div class="wish-card reveal"><span>08</span><p data-i18n="wish8">بتمنى ما حد يقربلك ولا يتطلع فيكي حتى او يشوف جمالك او يحكي عنك او يجيب اسمك على طرف لسانه عشان انتي اليييي</p></div>
+      </div>
+    </section>
+
+    <section class="section chapter-section" id="chapter"><button class="cipher-letter" data-char="ك" data-id="4" aria-label="Hidden letter">ك</button>
+      <div class="section-index">10 / 12</div>
+      <div class="chapter-content reveal"><p class="eyebrow" data-i18n="chapter_eyebrow">THE NEXT PAGE</p><p class="chapter-years">2026 <span>→</span> 2027</p><h2 data-i18n="chapter_title">A New Chapter</h2><p class="placeholder-copy" data-i18n="chapter_placeholder">بتمنى السنه الجايه تكون احلى من الي فاتو كلهم وما نتفرق يوم فيها ولا في كل عمرنا ويعدي توجيهي على خير وننجح وترتاحي من ضغط اهلك والي حواليكي وتتحقق كل امانينا</p><div class="chapter-sparkle">✦</div></div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-index">11 / 12</div>
+      <div class="section-heading reveal"><p class="eyebrow" data-i18n="gallery_eyebrow">A FEW FRAMES, A LOT OF FEELING</p><h2 data-i18n="gallery_title">Little Moments Gallery</h2><p class="section-description" data-i18n="gallery_desc">هالصور بقلبي محفوظين عشانك جزء منهم</p></div>
+      <button class="cipher-letter" data-char="ب" data-id="3" aria-label="Hidden letter">ب</button><div class="gallery-grid">
+        <button class="gallery-item gallery-large" data-image="assets/1.jfif"><span>PHOTO 01</span><small data-i18n="photo1_hint">هاي احلى عيون طبعا عيون حبيبتي</small></button>
+        <button class="gallery-item" data-image="assets/2.jfif"><span>PHOTO 02</span><small data-i18n="photo2_hint">سنسال كان على رقبه روح قلبي معه رساله مكتوبه من قلبها اكيد</small></button>
+        <button class="gallery-item" data-image="assets/3.jfif"><span>PHOTO 03</span><small data-i18n="photo3_hint">اول كلمه بحبك</small></button>
+      </div>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="section-index">12 / 12</div>
+      <div class="section-heading reveal"><p class="eyebrow" data-i18n="letter_eyebrow">ONE LAST THING</p><h2 data-i18n="letter_title">The Last Envelope</h2><p class="section-description" data-i18n="letter_desc">حاولت احكي جزء صغير من الي بقلبي بس طلع بيعبرش عن 1 بالميه</p></div>
+      <div class="cipher-panel reveal" id="cipherPanel">
+        <p data-i18n="cipher_title">اجمعي الحروف واكتشفي السر</p>
+        <div class="cipher-slots"><div class="cipher-slot" data-slot="0"></div><div class="cipher-slot" data-slot="1"></div><div class="cipher-slot" data-slot="2"></div><div class="cipher-slot" data-slot="3"></div></div>
+        <p id="cipherHint" data-i18n="cipher_hint">اسحبي الحروف المخبّاية وحطيها بالترتيب الصحيح.</p>
+        <p id="cipherSuccess" data-i18n="cipher_success" hidden>بحبك ❤️</p>
+      </div>
+      <button class="envelope reveal" id="finalEnvelope" aria-label="Open the final letter" disabled><span class="envelope-flap"></span><span class="envelope-seal">R</span><span class="envelope-label" data-i18n="open_letter">OPEN YOUR LETTER</span></button>
+      <div class="final-letter hidden" id="finalLetter"><p class="eyebrow" data-i18n="letter_inside">A LETTER FOR YOU</p><h3 data-i18n="letter_heading">Dear Rahaf,</h3><div class="final-letter-copy">
+<p data-i18n="final_p1">رهف يعمري انا</p>
+<p data-i18n="final_p2">مش محتاج مناسبه عشان اقولك قديه بحبك وقديه بعشق تفاصيلك وقديه انتي غاليه على قلبي خليني ابدا بجمالك</p>
+<p data-i18n="final_p3">اول اشي عيونك اخخخخخ من عيونك لما اشوفهم بحس هيغمى علي من هالسحر الي فيهم ولا نظراتك بيموتو ولا لونهم الي كل دقيقه لون وكل لون احلى من التاني ولا احساسهم ودفاهم لسه ذاكر اول نظره ومن اول نظره قدرتي توقعيني صرت مهووس فيكي ومدمنك قد ما احكي مش هقدر اوصلك قديه انا ذاااايب فيهم وبعشقهم</p>
+<p data-i18n="final_p4">احكيلك عن ضحكتك الي بتنسيني همومي ومجرد ما اسمعها ببطل مركز مع حد غير ضحكتك ولما اشوفها بضل صافن فيها وبحكي قديه حلوه وقديه انتي احلى لما تضحكي ضلك اضحكي بحب ضحكتك</p>
+<p data-i18n="final_p5">احكيلك عن ملامحك البريئه والناعمه كانك ملاك نازل من الجنه مين ما يشوفك يقولك قديه حلوه بس ولا واحد فيهم شايفك زي ما انا شايفك ولا احكيلك لما تخجلي كيف بيصير وجهك احمر وضحكتك معبيه وجهك حرفيا ومش مبالغه والله ما شفت احلى منك ولا هشوف</p>
+<p data-i18n="final_p6">احكيلك قديه بحب صوتك لما اسمعه كاني دخلت لعالم فش فيه غيري انا وانتي مش عارف اذا قلتلك قبل هيك بس لما اسمع صوتك بنعس من كتر ما انا مرتاح ومستحيل اشبع منه واه بحب صوتك كمان لا تحكي اسمي بحس انه مميز وحلو لاول مره او لا هو عادي بس عشان انتي الي حكيتيه بصوتك طلع حلو</p>
+<p data-i18n="final_p7">من اول ما شفتك دخلتي قلبي على طول كنت بحاول اقنع حالي انه اعجاب بس مقدرتش بالاخر اقتنعت اني ذايب فيكي وبتفاصيلك لو ضليت احكي من هان لاخر العمر مش هخلص مستحيل اشبع منك ولا من تفاصيلك ولا صوتك ولا عينيكي ولا ضحكتك</p>
+<p data-i18n="final_p8">اقولك عن جمال روحك قبل ما نتكلم كنت بحبك عشانك حلوه وهاديه ومحترمه وملكيش فالقصص كان باين عليكي كل اشي بس بعد ما حكينا اكتشفت قديه روحك حلوه وقلبك احلى تفكيرك واعيه وفاهمه بتحبي من قلبك بجد وحساسه كتييير وقلبك رقيق وابيض و صادقه ف حبيتك بزياده لا مش بس حبيتك هيك صرت مغرم فيكي</p>
+<p data-i18n="final_p9">واقولك بحبك اكتر من حالي اكتر من اي حد في حياتي ومستحيل احب غيرك ولا يدخل قلبي حد غيرك ولا اتطلع لحد غيرك ومستحيل انتي تطلعي منه هضل احبك لاخر يوم في عمري لو شو ما صار ومستحيل يقل بالعكس هيزيد اكتر واكتر بس برضه اعرفي اني بغاااار وكتير بغار من اي حد واي اشي بموت اصلا لما حد غيري يشوفك ولا يتطلع بعيونك ولا يمدحك او يتغزل فيكي عارف غباء وغلط بس مش بايدي بغار حتى من امك وابوكي ولك بموت مش بس بغار بغار من بيبي لسه مولود من بنت من ولد من كبير من صغير من قريب من غريب من صاحب من عدو من اي حد اصلا هغار عليكي من ولادنا مرات بفكر وبغار بس ف قد ما اقولك بغار ما بتكفي</p>
+<p data-i18n="final_p10">الله يحميلي اياكي وما تتعبي في يوم وتضلك مرتاحه ومبسوطه ويحميكي من عيون الكل وكلامهم وافعالهم</p>
+<p data-i18n="final_p11">انا طول الوقت مشتاقلك حتى لما كنتي جمبي كنت مشتاقلك ومشتاق لصوتك وعفكره بنساش ولا اشي بينا</p>
+<p class="letter-signature" data-i18n="final_p12">مشتااااقلك وبحبك يمرتيي</p>
+</div></div>
+      <footer class="site-footer"><span>RAHAF <i>♡</i></span><p data-i18n="footer_text">Made for one person, with a thousand little thoughts.</p><a href="#home" data-i18n="back_top">BACK TO THE BEGINNING ↑</a></footer>
+    </section>
+  </main>
+
+  <div class="modal" id="contentModal" role="dialog" aria-modal="true" aria-label="A hidden note"><div class="modal-backdrop" data-close-modal></div><div class="modal-panel"><button class="modal-close" data-close-modal aria-label="Close">×</button><p class="eyebrow" id="modalEyebrow">A LITTLE NOTE</p><h3 id="modalTitle">For you</h3><p id="modalText"></p></div></div>
+  <div class="lightbox" id="lightbox"><button class="lightbox-close" id="lightboxClose">×</button><img id="lightboxImage" src="" alt="Memory"></div>
+  <script src="js/language.js"></script><script src="js/main.js"></script><script src="js/animations.js"></script><script src="js/surprises.js"></script><script src="js/memories.js"></script>
+</body>
+</html>
