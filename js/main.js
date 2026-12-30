@@ -987,18 +987,20 @@ if (audio && playBtn && progress) {
 
         if (!scene) return;
 
-        numberElement.textContent =
-            `SCENE ${String(currentScene + 1).padStart(2, "0")} / 06`;
+        const language = (typeof currentLanguage !== "undefined" && currentLanguage === "en") ? "en" : "ar";
+        const copy = translations[language];
+        numberElement.textContent = language === "en"
+            ? `${copy.lm_scene_label} ${String(currentScene + 1).padStart(2, "0")} / 06`
+            : `${copy.lm_scene_label} ${String(currentScene + 1).padStart(2, "0")} / 06`;
 
-        titleElement.textContent = scene.title;
-        descriptionElement.textContent = scene.text;
+        titleElement.textContent = copy.lm_scene_titles[currentScene] || scene.title;
+        descriptionElement.textContent = copy.lm_scene_texts[currentScene] || scene.text;
 
         backButton.disabled = currentScene === 0;
-
         setNextButton(
             currentScene === scenes.length - 1
-                ? "اخر اشي"
-                : "كملي"
+                ? copy.lm_last
+                : copy.lm_continue
         );
 
         showScreen(sceneScreen);
@@ -1031,7 +1033,8 @@ if (audio && playBtn && progress) {
             nextButton.hidden = false;
             backButton.disabled = true;
 
-            setNextButton("التالي");
+            const language = (typeof currentLanguage !== "undefined" && currentLanguage === "en") ? "en" : "ar";
+            setNextButton(translations[language].lm_next);
 
             showScreen(intro);
             drawBackground();
@@ -1051,14 +1054,15 @@ if (audio && playBtn && progress) {
         // الانتقال إلى الختام
         currentScene = 6;
 
-        endingElement.textContent = endingText;
+        const language = (typeof currentLanguage !== "undefined" && currentLanguage === "en") ? "en" : "ar";
+        endingElement.textContent = translations[language].lm_ending_text || endingText;
 
         showScreen(endingScreen);
 
         backButton.disabled = false;
 
         // الزر يظل ظاهرًا في الختام
-        setNextButton("ابداي من الاول");
+        setNextButton(translations[language].lm_restart);
 
         drawBackground();
     }
@@ -1100,6 +1104,18 @@ if (audio && playBtn && progress) {
     startButton.addEventListener("click", startExperience);
     nextButton.addEventListener("click", nextScene);
     backButton.addEventListener("click", previousScene);
+
+    document.addEventListener("rahaf:languageChanged", () => {
+        if (currentScene >= 0 && currentScene < scenes.length) {
+            updateScene();
+        } else if (currentScene === 6) {
+            const language = (typeof currentLanguage !== "undefined" && currentLanguage === "en") ? "en" : "ar";
+            endingElement.textContent = translations[language].lm_ending_text || endingText;
+            const copy = translations[language];
+            setNextButton(copy.lm_restart);
+            backButton.querySelector("span")?.replaceChildren(document.createTextNode(copy.lm_back));
+        }
+    });
 
     /* ==========================================
        INITIAL STATE

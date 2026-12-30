@@ -97,6 +97,28 @@ const translations = {
     "photo1_hint": "The most beautiful eyes, of course—my love’s eyes.",
     "photo2_hint": "A necklace that was around my love’s neck, with a message written from her heart.",
     "photo3_hint": "The first “I love you”.",
+    "lm_intro_eyebrow": "A QUESTION FOR YOU",
+    "lm_intro_title": "Do you know<br>how much I love you?",
+    "lm_intro_text": "Let me try to describe it...",
+    "lm_start": "Show me",
+    "lm_ending_eyebrow": "BEYOND EVERYTHING",
+    "lm_ending_title": "You know what?",
+    "lm_back": "Go back",
+    "lm_next": "Next",
+    "lm_continue": "Continue",
+    "lm_last": "One last thing",
+    "lm_restart": "Start again",
+    "lm_scene_label": "SCENE",
+    "lm_scene_titles": ["As big as the universe?", "What about the seas and oceans?", "Maybe as vast as the sky and its stars?", "Could it be as long as time?", "What about the rain?", "Do you know what the hardest thing is?"],
+    "lm_scene_texts": [
+      "As vast as these enormous spaces whose beginning and end are unknown?\nAs vast as all the galaxies, stars, and planets that have not yet been discovered?\nAs vast as all this greatness and wonder that no one can fully comprehend?\n\nYou know? No matter how big the universe is, my love for you is bigger than it and beyond any description anyone could imagine.\n\nAnd whenever I think about how vast the universe is, I wonder how one person managed to take up so much space in my heart — and that person is you.",
+      "As vast as every drop of water in them?\nAs vast as their endless waves, and depths of which not even one percent has been explored?\nAs vast as their horizons, where you can keep looking without getting tired and still not know where they end?\n\nEven the sea and the ocean, with all their calm, majesty, size, and vastness, have a shore that brings you to their end...\n\nBut every day, I find more room in my love for you. I keep trying to discover how I can express my love, and every day I feel there are still more words and feelings I want to tell you. I think they will discover the seas and oceans before I figure out how to make you understand how much I love you.",
+      "As countless as every star shining at night, and every distant light we see from years ago?\nAs beautiful as the sky filled with stars, and all the moments you spend gazing at it?\nAs countless as every time I saw the moon and got lost in thought, seeing you in it?\n\nIf I could count every star in the sky, I might reach an enormous number...\n\nBut I could never count every time you crossed my mind, or every time I smiled just because I remembered you.\n\nAnd if I told you I love you as much as every star in the sky, it still wouldn't be enough... because even the sky, with all its stars, secrets, and vastness, cannot describe how much I love you.",
+      "As long as every second I've lived?\nAs long as the days that have passed, the years I've lived, and the unknown future?\nAs long as all the time that could pass from the beginning of my life to its end?\n\nTime moves on, days change, and everything around us changes...\n\nBut there is one thing that doesn't just stay the same; on the contrary, with every day and every second, it grows even more: my love for you.\n\nAnd if I spent my entire life with you, I could never get tired of you or love you any less.",
+      "As wonderful as the feeling I get when it rains?\nAs peaceful as its sound, its smell, the beautiful sky, and the comfort I feel when it rains?\n\nYes, I love the rain, but there is no comparison between you and it. I love the feeling that comes with the rain, but I love all of you, every little detail.",
+      "No matter how hard I try to describe how much I love you, and no matter which words I choose, I feel they are too few for you.\n\nBecause some feelings are too big to be put into words, and you are all those feelings to me. I love youuu."
+    ],
+    "lm_ending_text": "You know what?\n\nAfter all these comparisons, I realized there is nothing in this world I can compare my love for you to...\n\nThe One who created the universe in all its greatness planted your love in my heart, and made something inside me grow more every day than the day before (my love for you).\n\nMy love for you is deeper than the depths of the seas and oceans, and bigger than any space you could imagine.\n\nThe sky has its moon, and you are my moon, the light that makes my days more beautiful.\n\nThe best moments of my life are the moments I spend with you, and the moments when you are there.\n\nThe feeling of rain is beautiful, but the feeling I have with you is so much more beautiful... and I hope one day you will be beside me when it rains.\n\nEverything I told you my love could match has its limits... except my love for you. It grows every day, and every day I find myself loving you more than the day before.\n\nI don't just love you...\nI adore you, I'm smitten with you, and I'm completely lost in you.\n\nAnd I choose you, every time, in every lifetime, every universe, every moment, every sky where you are my moon, and every sea where you are my peace.",
     "song_label": "A SONG FOR YOU",
     "song_heading": "Our Song",
     "song_description": "There are songs I listen to and love, but this one reminds me of you the moment I hear it.",
@@ -200,7 +222,7 @@ const translations = {
     "final_verdict": "الحكم",
     "verdict": "متهمه بسرقه قلبي",
     "file_verdict": "قررت  عقابها هيكون انه هتصير مرتي عشان اقدر اعفو عنها (صح ممنوع الاعتراض على القرار)",
-    "evidence_button": "",
+    "evidence_button": "اكشفي أدلة إضافية",
     "universe_eyebrow": "شويه اعترافات",
     "universe_title": "اختاري نجمة، فيها رسايل الك",
     "universe_desc": "كل نجمة مخبّي فيها اعتراف صغير.",
@@ -249,13 +271,35 @@ const translations = {
     "photo1_hint": "هاي احلى عيون طبعا عيون حبيبتي",
     "photo2_hint": "سنسال كان على رقبه روح قلبي معه رساله مكتوبه من قلبها اكيد",
     "photo3_hint": "اول كلمه بحبك",
+    "lm_intro_eyebrow": "سؤال إلك",
+    "lm_intro_title": "بتعرفي قديه<br>بحبك؟",
+    "lm_intro_text": "خليني أحاول أوصفلك...",
+    "lm_start": "ورجيني",
+    "lm_ending_eyebrow": "أبعد من كل إشي",
+    "lm_ending_title": "بتعرفي شو؟",
+    "lm_back": "ارجعي",
+    "lm_next": "الي بعده",
+    "lm_continue": "كملي",
+    "lm_last": "اخر اشي",
+    "lm_restart": "ابداي من الاول",
+    "lm_scene_label": "المشهد",
+    "lm_scene_titles": ["قد الكون؟", "طيب قد البحار والمحيطات؟", "طيب ممكن قد السما ونجومها؟", "معقول قد الوقت؟", "طيب قد المطر؟", "طيب بتعرفي شو أصعب إشي؟"],
+    "lm_scene_texts": [
+      "قد هالمساحات الضخمه اللي مش معروف إلها بداية من نهاية؟\nقد كل المجرّات والنجوم والكواكب اللي لسه ما اكتشفت؟\nقد كل هالعظمة والمعجزات الي فيه، الي محدش قادر يستوعبها؟\n\nبتعرفي؟ مهما كان الكون كبير حبي إلك أكبر منه ومن اي وصف ممكن يخطر ببال حد.\n\nوكل ما أفكر قديش الكون كبير، بستغرب كيف شخص واحد قدر ياخد كل هالمكان بقلبي وهو انتي.",
+      "قد كل قطرة مي فيهم؟\nقد امواجهم اللي بتوقفش، وقد عمقهم الي لحد هلقيت محدش قدر يكتشف 1 بالميه منهم؟\nوقد امتدادهم اللي بخليكي تضلي تتطلعي فيه وما تملي وما تعرفي اخره وين؟\n\nحتى البحر والمحيط، بكل هدوئهم وهيبتهم وكبرهم وضخامتهم، في إلهم شط بيوصلك لعندهم...\n\nبس أنا كل يوم بلاقي بحبي إلك مساحة أكبر وبحاول اكتشف كيف ممكن اعبرلك عن حبي، وكل يوم بحس إنه لسه في كلام ومشاعر أكثر بدي أحكيلك إياها. بعتقد هيكتشفو البحار والمحيطات وانا لسه مش عارف كيف اخليكي تعرفي حبي الك",
+      "قد كل نجمة بتلمع بالليل، وكل ضو بعيد بنشوفه من سنين؟\nقد جمال السما لما تكون مليانة نجوم، وقد اللحظات اللي بتضلي تتأملي فيها؟\nوقد كل مرة شفت القمر فيها وضليت سرحان فيه، وشايفك فيه؟\n\nلو قدرت أعدّ كل نجمة بالسما، يمكن أوصل لرقم ضخم...\n\nبس مستحيل أقدر أعدّ كل مرة خطرتي فيها ببالي، أو كل مرة ابتسمت فيها بس لأني تذكرتك.\n\nولو قلتلك إني بحبك بعدد كل نجمة بالسما، برضه مش هتكفي... لأن حتى السما بكل نجومها واسرارها وضخامتها بتقدرش توصف قديش بحبك.",
+      "قد كل ثانية مرّت من عمري؟\nقد الأيام اللي راحت، والسنين اللي عشتها، والمستقبل المجهول؟\nقد كل الوقت اللي ممكن يمر من أول عمري لآخره؟\n\nالوقت بيمشي، والأيام بتتغير، وكل إشي حوالينا بيتغير...\n\nبس في إشي واحد مش بس بضل زي ما هو، بالعكس، مع كل يوم وكل ثانية بيزيد أكتر، وهو حبي إلك.\n\nولو قضيت كل عمري معك، مستحيل أملّ منك، أو يقل حبي إلك بيوم من الأيام.",
+      "طيب قد الشعور الحلو اللي بحسّه وقت المطر؟\nقد هدوءه، وصوته، وريحته، وجمال السما والراحة الي بحسها وقت المطر؟\n\nصح أنا بحب المطر، بس فش مقارنة بينك وبينه؛ أنا بحب الشعور اللي بيجيني وقت المطر، بس إنتِ بحبك كُلّك، بكل تفاصيلك.",
+      "إني مهما حاولت أوصفلك قديش بحبك، ومهما اخترت كلمات، بحس إنها قليلة عليكِ.\n\nلأنه في مشاعر أكبر من إنها تنحكى، وإنتِ عندي كل هالمشاعر بحبكككك."
+    ],
+    "lm_ending_text": "بتعرفي شو؟\n\nبعد كل هالمقارنات، اكتشفت إنه فش إشي بالدنيا ممكن أقارن حبي إلك فيه...\n\nالي خلق الكون بعظمته، زرع حبك بقلبي، وخلّى إشي جواي يكبر كل يوم أكثر من اللي قبله (حبك).\n\nحبي إلك أعمق من أعماق البحار و المحيطات، وأكبر من كل المساحات اللي ممكن تتخيليها.\n\nالسما إلها قمر، وإنتِ قمري، والنور اللي بخلّي أيامي أحلى.\n\nوأحلى أوقات حياتي هي الأوقات اللي بقضيها معك، واللحظات اللي بتكوني فيها.\n\nوشعور المطر حلو، بس شعوري معك أحلى بكتيير... وبتمنى ييجي يوم تكوني فيه جنبي وتمطر.\n\nلأنه كل إشي كنت أحكيلك إنه قدّه، إله حدود...\nإلا حبي إلك، كل يوم بيكبر، وكل يوم بلاقي حالي بحبك أكثر من اليوم اللي قبله.\n\nأنا مش بس بحبك...\nأنا بعشقك، ومغرم فيكي، ودايب فيكي.\n\nوبختارك إنتِ، بكل مرة، وبكل عمر وبكل كون وبكل وقت وبكل سما تكوني قمري وبكل بحر تكوني هدوئي",
     "song_label": "A SONG FOR YOU",
     "song_heading": "أغنيتنا",
     "song_description": "في اغاني بسمعها وبحبها بس هاي الاغنيه اول ما اسمعها بتذكرك",
     "song_title": "غار القمر",
     "song_artist": "رامي صبري",
     "song_dedication": "عارف قديه بتحبيها وان شاء الله بنفتحها بفرحنا",
-    "song_footer": "Some songs become memories.",
+    "song_footer": "بعض الأغاني بتصير ذكريات.",
     "letter_eyebrow": "آخر إشي",
     "letter_title": "الظرف الأخير",
     "letter_desc": "حاولت احكي جزء صغير من الي بقلبي بس طلع بيعبرش عن 1 بالميه",
@@ -297,7 +341,16 @@ function applyLanguage(lang) {
   currentLanguage = lang; localStorage.setItem('rahaf-language', lang);
   document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
   document.body.dir = lang === 'ar' ? 'rtl' : 'ltr';
-  document.querySelectorAll('[data-i18n]').forEach(el => { const key = el.dataset.i18n; if (translations[lang][key] !== undefined) el.textContent = translations[lang][key] });
+  const loveSection = document.getElementById('love-measure');
+  if (loveSection) loveSection.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.dataset.i18n;
+    if (translations[lang][key] !== undefined) {
+      if (key === 'lm_intro_title') el.innerHTML = translations[lang][key];
+      else el.textContent = translations[lang][key];
+    }
+  });
+  document.dispatchEvent(new CustomEvent('rahaf:languageChanged', { detail: { language: lang } }));
   const success = document.getElementById('cipherSuccess'); if (success && !success.hidden) success.textContent = translations[lang].cipher_success;
   const hint = document.getElementById('cipherHint'); if (hint && hint.dataset.i18n && translations[lang][hint.dataset.i18n]) hint.textContent = translations[lang][hint.dataset.i18n];
   const env = document.getElementById('finalEnvelope'); if (env && !env.disabled) env.querySelector('.envelope-label').textContent = translations[lang].open_letter;
