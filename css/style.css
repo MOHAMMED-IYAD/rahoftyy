@@ -374,7 +374,10 @@ body[dir="rtl"] .section-index {
 
 
 
-/* SONG SECTION */
+
+/* ==========================================
+   SONG SECTION
+========================================== */
 
 .song-section {
     position: relative;
@@ -417,7 +420,10 @@ body[dir="rtl"] .section-index {
     line-height: 1.9;
 }
 
-/* SONG CARD */
+
+/* ==========================================
+   SONG CARD
+========================================== */
 
 .song-card {
     max-width: 560px;
@@ -433,7 +439,10 @@ body[dir="rtl"] .section-index {
     box-shadow: 0 20px 70px rgba(0, 0, 0, .25);
 }
 
-/* SONG COVER */
+
+/* ==========================================
+   SONG COVER
+========================================== */
 
 .song-artwork {
     width: 180px;
@@ -452,7 +461,10 @@ body[dir="rtl"] .section-index {
     display: block;
 }
 
-/* SONG INFO */
+
+/* ==========================================
+   SONG INFO
+========================================== */
 
 .song-info {
     margin-bottom: 32px;
@@ -480,7 +492,10 @@ body[dir="rtl"] .section-index {
     font-size: 13px;
 }
 
-/* AUDIO PLAYER */
+
+/* ==========================================
+   AUDIO PLAYER
+========================================== */
 
 .custom-audio-player {
     width: 100%;
@@ -564,7 +579,114 @@ body[dir="rtl"] .section-index {
     font-variant-numeric: tabular-nums;
 }
 
-/* DEDICATION */
+
+/* ==========================================
+   SONG LYRICS - SPOTIFY STYLE
+========================================== */
+
+.song-lyrics {
+    width: 100%;
+    margin-top: 30px;
+    padding: 25px 15px;
+    text-align: center;
+    overflow: hidden;
+    direction: rtl;
+}
+
+.lyrics-label {
+    display: block;
+    color: var(--rose);
+    font-family: var(--sans);
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+/* Lyrics container */
+
+.lyrics-display {
+    min-height: 170px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+    text-align: center;
+}
+
+/* All lyric lines */
+
+.lyrics-line {
+    width: 100%;
+    margin: 0;
+    line-height: 1.8;
+    font-family: inherit;
+    will-change: opacity, transform, filter;
+
+    transition:
+        opacity .65s cubic-bezier(.22, 1, .36, 1),
+        transform .65s cubic-bezier(.22, 1, .36, 1),
+        filter .65s ease,
+        color .65s ease,
+        text-shadow .65s ease;
+}
+
+/* Previous and next lines */
+
+.lyrics-previous,
+.lyrics-next {
+    color: var(--muted);
+    font-size: 13px;
+    opacity: .3;
+    filter: blur(1px);
+    transform: scale(.94);
+}
+
+/* Current active line */
+
+.lyrics-current {
+    color: var(--soft);
+    font-size: 19px;
+    font-weight: 600;
+    opacity: 1;
+    filter: blur(0);
+    transform: scale(1);
+    text-shadow: 0 0 25px rgba(165, 45, 80, .2);
+}
+
+/* Smooth transition when lyrics change */
+
+.lyrics-enter {
+    animation: spotifyLyricsEnter .7s cubic-bezier(.22, 1, .36, 1);
+}
+
+@keyframes spotifyLyricsEnter {
+    0% {
+        opacity: .25;
+        transform: translateY(15px) scale(.96);
+        filter: blur(4px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+    }
+}
+
+/* Special twentieth line */
+
+.lyrics-current.special-line {
+    color: #d9a0b5 !important;
+    text-shadow:
+        0 0 12px rgba(217, 160, 181, .5),
+        0 0 25px rgba(217, 160, 181, .25);
+}
+
+
+/* ==========================================
+   DEDICATION
+========================================== */
 
 .song-dedication {
     margin-top: 35px;
@@ -585,7 +707,10 @@ body[dir="rtl"] .section-index {
     line-height: 2;
 }
 
-/* FOOTER */
+
+/* ==========================================
+   FOOTER
+========================================== */
 
 .song-footer {
     margin-top: 30px;
@@ -593,6 +718,77 @@ body[dir="rtl"] .section-index {
     font-family: var(--sans);
     font-size: 10px;
     letter-spacing: 1px;
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+    .song-section {
+        padding: 100px 7vw;
+    }
+
+    .song-card {
+        padding: 30px 22px;
+    }
+}
+
+@media (max-width: 480px) {
+    .song-section {
+        padding: 85px 5vw;
+    }
+
+    .song-description {
+        margin-bottom: 40px;
+    }
+
+    .song-card {
+        padding: 25px 16px;
+    }
+
+    .song-artwork {
+        width: 155px;
+        height: 155px;
+    }
+
+    .song-lyrics {
+        padding: 20px 8px;
+    }
+
+    .lyrics-display {
+        min-height: 155px;
+        gap: 12px;
+    }
+
+    .lyrics-current {
+        font-size: 17px;
+    }
+
+    .lyrics-previous,
+    .lyrics-next {
+        font-size: 12px;
+    }
+}
+
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .lyrics-line {
+        transition: none;
+    }
+
+    .lyrics-enter {
+        animation: none;
+    }
+
+    .song-play-btn {
+        transition: none;
+    }
 }
 
 /* ARABIC */

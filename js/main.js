@@ -1,114 +1,281 @@
 document.addEventListener("DOMContentLoaded", () => {
     const progress = document.getElementById("readingProgress");
+
     const updateProgress = () => {
         const max = document.documentElement.scrollHeight - innerHeight;
         progress.style.width = (max > 0 ? (scrollY / max) * 100 : 0) + "%";
     };
+
     addEventListener("scroll", updateProgress, { passive: true });
     updateProgress();
+
     const menu = document.getElementById("mobileNav");
+
     document
         .getElementById("menuToggle")
         ?.addEventListener("click", () => menu.classList.toggle("active"));
+
     menu
         ?.querySelectorAll("a")
         .forEach((a) =>
             a.addEventListener("click", () => menu.classList.remove("active")),
         );
+
     const finalEnvelope = document.getElementById("finalEnvelope");
+
     finalEnvelope?.addEventListener("click", () => {
         if (finalEnvelope.disabled) return;
+
         finalEnvelope.classList.toggle("open");
         document.getElementById("finalLetter").classList.toggle("hidden");
     });
+
     const letters = [...document.querySelectorAll(".cipher-letter")],
         slots = [...document.querySelectorAll(".cipher-slot")];
+
     let placed = ["", "", "", ""];
+
     function resetCipher() {
         placed = ["", "", "", ""];
+
         slots.forEach((x) => {
             x.textContent = "";
             x.classList.remove("filled");
         });
+
         letters.forEach((x) => {
             x.classList.remove("used");
             x.dataset.used = "false";
         });
+
         document.getElementById("cipherSuccess").hidden = true;
         document.getElementById("cipherHint").dataset.i18n = "cipher_reset";
+
         document.getElementById("cipherHint").textContent =
             translations[
                 document.documentElement.lang === "ar" ? "ar" : "en"
             ].cipher_reset;
     }
+
     function complete() {
         if (placed.join("") === "بحبك") {
             document.getElementById("cipherSuccess").hidden = false;
             document.getElementById("cipherHint").dataset.i18n = "cipher_done";
+
             document.getElementById("cipherHint").textContent =
                 translations[
                     document.documentElement.lang === "ar" ? "ar" : "en"
                 ].cipher_done;
+
             finalEnvelope.disabled = false;
             finalEnvelope.classList.remove("locked");
+
             finalEnvelope.querySelector(".envelope-label").textContent =
                 translations[
                     document.documentElement.lang === "ar" ? "ar" : "en"
                 ].open_letter;
+
         } else if (placed.every(Boolean)) {
             resetCipher();
         }
     }
+
     function place(letter, slotIndex = null) {
         if (letter.dataset.used === "true") return;
+
         let index = slotIndex === null ? placed.findIndex((x) => !x) : slotIndex;
+
         if (index < 0 || placed[index]) return;
+
         placed[index] = letter.dataset.char;
         slots[index].textContent = letter.dataset.char;
         slots[index].classList.add("filled");
+
         letter.dataset.used = "true";
         letter.classList.add("used");
+
         complete();
     }
+
     letters.forEach((letter) => {
         letter.dataset.used = "false";
         letter.setAttribute("draggable", "true");
+
         letter.addEventListener("click", () => place(letter));
+
         letter.addEventListener("dragstart", (e) => {
             e.dataTransfer.setData("text/plain", letter.dataset.id);
         });
     });
+
     slots.forEach((slot, index) => {
         slot.addEventListener("dragover", (e) => e.preventDefault());
+
         slot.addEventListener("drop", (e) => {
             e.preventDefault();
+
             const letter = letters.find(
                 (x) => x.dataset.id === e.dataTransfer.getData("text/plain"),
             );
+
             if (letter) place(letter, index);
         });
     });
 });
+
+
+
+/* ==========================================
+   SONG PLAYER + SYNCHRONIZED LYRICS
+========================================== */
+
 const audio = document.getElementById("ourSong");
 const playBtn = document.getElementById("songPlayBtn");
 const progress = document.getElementById("songProgress");
+
 const currentTimeText = document.getElementById("songCurrentTime");
 const durationText = document.getElementById("songDuration");
 
-if (audio && playBtn && progress) {
+const lyricsPrevious = document.getElementById("lyricsPrevious");
+const lyricsCurrent = document.getElementById("lyricsCurrent");
+const lyricsNext = document.getElementById("lyricsNext");
+
+if (
+    audio &&
+    playBtn &&
+    progress &&
+    currentTimeText &&
+    durationText &&
+    lyricsPrevious &&
+    lyricsCurrent &&
+    lyricsNext
+) {
 
     const startAt = 140;
 
-    audio.addEventListener("loadedmetadata", () => {
-        audio.currentTime = Math.min(startAt, audio.duration);
+    
+const lyrics = [
+    { time: 14, text: "غار القمر من حبه فيا" },
+    { time: 20, text: "خبى النهار عن البشر" },
+    { time: 25, text: "والشمس مكسوفة من الغزل" },
+    { time: 31, text: "بين النجوم اسمي اتشهر" },
+    { time: 38, text: "غار القمر من حبه فيا" },
+    { time: 44, text: "خبى النهار عن البشر" },
+    { time: 50, text: "والشمس مكسوفة من الغزل" },
+    { time: 55, text: "بين النجوم اسمي اتشهر" },
+    { time: 62.5, text: "وسلام سلام لأيام زمان" },
+    { time: 70, text: "وامانة عليك يا هوا" },
+    { time: 74, text: "حب ينادينا يراهن علينا" },
+    { time: 81, text: "يعلينا فوق للسما" },
+    { time: 84.7, text: "وننسى اللي كان وأيام زمان" },
+    { time: 92, text: "وامانة عليك يا هوا" },
+    { time: 96, text: "احكي علينا اكتب أسامينا" },
+    { time: 103, text: "للدنيا والناس كلها" },
+    { time: 124, text: "ضحك البكى طبطب عليا" },
+    { time: 129, text: "والصبر على الصبر صبر" },
+    { time: 134.5, text: "واليأس يرقص من الأمل" },
+    { time: 140, text: "لما الحبيب قلبه انتصر", special: true },
+    { time: 147.3, text: "وسلام سلام لأيام زمان" },
+    { time: 155, text: "وامانة عليك يا هوا" },
+    { time: 158.5, text: "حب ينادينا يراهن علينا" },
+    { time: 166, text: "يعلينا فوق للسما" },
+    { time: 169.5, text: "وننسى اللي كان وأيام زمان" },
+    { time: 177, text: "وامانة عليك يا هوا" },
+    { time: 181, text: "احكي علينا اكتب أسامينا" },
+    { time: 188.5, text: "للدنيا والناس كلها" }
+];
 
-        progress.max = audio.duration;
+
+    let currentIndex = -1;
+    let startPositionSet = false;
+
+    function formatSongTime(seconds) {
+        if (!Number.isFinite(seconds)) return "0:00";
+
+        const minutes = Math.floor(seconds / 60);
+        const remaining = Math.floor(seconds % 60);
+
+        return `${minutes}:${String(remaining).padStart(2, "0")}`;
+    }
+
+    function findCurrentLine(time) {
+        let index = -1;
+
+        for (let i = 0; i < lyrics.length; i++) {
+            if (time >= lyrics[i].time) {
+                index = i;
+            } else {
+                break;
+            }
+        }
+
+        return index;
+    }
+
+    function updateLyrics(force = false) {
+        const newIndex = findCurrentLine(audio.currentTime);
+
+        if (newIndex === currentIndex && !force) return;
+
+        currentIndex = newIndex;
+
+        const previous = lyrics[currentIndex - 1];
+        const current = lyrics[currentIndex];
+        const next = lyrics[currentIndex + 1];
+
+        lyricsPrevious.textContent = previous ? previous.text : "";
+        lyricsNext.textContent = next ? next.text : "";
+
+        lyricsCurrent.classList.remove("special-line");
+
+        // Restart transition
+        lyricsCurrent.classList.remove("lyrics-enter");
+
+        void lyricsCurrent.offsetWidth;
+
+        lyricsCurrent.textContent = current ? current.text : "";
+
+        if (current && current.special) {
+            lyricsCurrent.classList.add("special-line");
+        }
+
+        lyricsCurrent.classList.add("lyrics-enter");
+    }
+
+    function updatePlayer() {
         progress.value = audio.currentTime;
 
-        currentTimeText.textContent = formatSongTime(audio.currentTime);
-        durationText.textContent = formatSongTime(audio.duration);
+        currentTimeText.textContent = formatSongTime(
+            audio.currentTime
+        );
+
+        updateLyrics();
+    }
+
+    // Load audio metadata
+    audio.addEventListener("loadedmetadata", () => {
+
+        progress.max = audio.duration;
+
+        if (!startPositionSet) {
+            audio.currentTime = Math.min(startAt, audio.duration);
+            startPositionSet = true;
+        }
+
+        progress.value = audio.currentTime;
+
+        currentTimeText.textContent = formatSongTime(
+            audio.currentTime
+        );
+
+        durationText.textContent = formatSongTime(
+            audio.duration
+        );
+
+        updateLyrics(true);
     });
 
+    // Play / Pause
     playBtn.addEventListener("click", async () => {
 
         if (audio.paused) {
@@ -125,47 +292,39 @@ if (audio && playBtn && progress) {
 
     audio.addEventListener("play", () => {
         playBtn.innerHTML = '<i class="fas fa-pause"></i>';
+        playBtn.setAttribute("aria-label", "إيقاف مؤقت");
     });
 
     audio.addEventListener("pause", () => {
         playBtn.innerHTML = '<i class="fas fa-play"></i>';
+        playBtn.setAttribute("aria-label", "تشغيل الأغنية");
     });
 
-    audio.addEventListener("timeupdate", () => {
-        progress.value = audio.currentTime;
-        currentTimeText.textContent = formatSongTime(audio.currentTime);
-    });
+    // Sync lyrics and progress
+    audio.addEventListener("timeupdate", updatePlayer);
+    audio.addEventListener("seeked", () => updatePlayer());
 
+    // Seek
     progress.addEventListener("input", () => {
         audio.currentTime = Number(progress.value);
+        updatePlayer();
     });
 
+    // Audio ended
     audio.addEventListener("ended", () => {
         playBtn.innerHTML = '<i class="fas fa-play"></i>';
+        playBtn.setAttribute("aria-label", "تشغيل الأغنية");
     });
 
-    function formatSongTime(seconds) {
-        if (!Number.isFinite(seconds)) return "0:00";
-
-        const minutes = Math.floor(seconds / 60);
-        const remaining = Math.floor(seconds % 60);
-
-        return `${minutes}:${String(remaining).padStart(2, "0")}`;
-    }
 }
 
 
-
-
-
-
+/* ==========================================
+   LOVE MEASURE — CANVAS BACKGROUND ENGINE
+========================================== */
 
 (() => {
     "use strict";
-
-    /* ==========================================
-       LOVE MEASURE — CANVAS BACKGROUND ENGINE
-    ========================================== */
 
     const section = document.getElementById("love-measure");
 
@@ -989,6 +1148,7 @@ if (audio && playBtn && progress) {
 
         const language = (typeof currentLanguage !== "undefined" && currentLanguage === "en") ? "en" : "ar";
         const copy = translations[language];
+
         numberElement.textContent = language === "en"
             ? `${copy.lm_scene_label} ${String(currentScene + 1).padStart(2, "0")} / 06`
             : `${copy.lm_scene_label} ${String(currentScene + 1).padStart(2, "0")} / 06`;
@@ -997,6 +1157,7 @@ if (audio && playBtn && progress) {
         descriptionElement.textContent = copy.lm_scene_texts[currentScene] || scene.text;
 
         backButton.disabled = currentScene === 0;
+
         setNextButton(
             currentScene === scenes.length - 1
                 ? copy.lm_last
@@ -1034,6 +1195,7 @@ if (audio && playBtn && progress) {
             backButton.disabled = true;
 
             const language = (typeof currentLanguage !== "undefined" && currentLanguage === "en") ? "en" : "ar";
+
             setNextButton(translations[language].lm_next);
 
             showScreen(intro);
@@ -1055,6 +1217,7 @@ if (audio && playBtn && progress) {
         currentScene = 6;
 
         const language = (typeof currentLanguage !== "undefined" && currentLanguage === "en") ? "en" : "ar";
+
         endingElement.textContent = translations[language].lm_ending_text || endingText;
 
         showScreen(endingScreen);
@@ -1108,11 +1271,16 @@ if (audio && playBtn && progress) {
     document.addEventListener("rahaf:languageChanged", () => {
         if (currentScene >= 0 && currentScene < scenes.length) {
             updateScene();
+
         } else if (currentScene === 6) {
             const language = (typeof currentLanguage !== "undefined" && currentLanguage === "en") ? "en" : "ar";
+
             endingElement.textContent = translations[language].lm_ending_text || endingText;
+
             const copy = translations[language];
+
             setNextButton(copy.lm_restart);
+
             backButton.querySelector("span")?.replaceChildren(document.createTextNode(copy.lm_back));
         }
     });
