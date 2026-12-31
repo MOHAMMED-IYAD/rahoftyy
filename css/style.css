@@ -32,13 +32,14 @@ body {
     max-width: 100%;
     background: var(--bg);
     color: var(--soft);
-    font-family: var(--sans);
+    font-family: var(--sans) !important;
     overflow-x: clip;
 }
 
 body[dir="rtl"] {
-    font-family: var(--arabic)
+    font-family: var(--arabic) !important
 }
+
 
 a {
     color: inherit;
@@ -367,7 +368,7 @@ body[dir="rtl"] .eyebrow {
 }
 
 body[dir="rtl"] .section-index {
-    font-family: var(--sans)
+    font-family: var(--sans) !important
 }
 
 
@@ -601,7 +602,7 @@ body[dir="rtl"] .song-heading,
 body[dir="rtl"] .song-description,
 body[dir="rtl"] .song-info,
 body[dir="rtl"] .song-dedication p {
-    font-family: var(--arabic);
+    font-family: var(--arabic) !important;
 }
 
 body[dir="rtl"] .song-label,
@@ -648,10 +649,22 @@ body[dir="rtl"] .song-small-label {
 
 
 
-/* =========================================
-   LOVE MEASURE — COMPLETE CSS
-========================================= */
+/* =====================================
+   LOVE MEASURE — LANGUAGE FONTS
+===================================== */
 
+/* LOVE MEASURE — SAME SITE FONTS */
+
+#love-measure,
+#love-measure * {
+    font-family: inherit;
+}
+
+#love-measure .lm-screen h1,
+#love-measure .lm-screen h2,
+#love-measure .lm-brand {
+    font-family: var(--serif);
+}
 #love-measure {
     --lm-bg: #080609;
     --lm-burgundy: #681c36;
@@ -677,7 +690,7 @@ body[dir="rtl"] .song-small-label {
         ),
         var(--lm-bg);
     color: var(--lm-white);
-    font-family: inherit;
+    font-family: var(--sans);
 }
 
 /* BACKGROUND CANVAS */
@@ -721,7 +734,7 @@ body[dir="rtl"] .song-small-label {
 }
 
 .lm-brand {
-    font-family: serif;
+    font-family: serif !important;
     font-size: 25px;
     font-weight: 600;
     letter-spacing: 2px;
@@ -885,7 +898,7 @@ body[dir="rtl"] .song-small-label {
     border-radius: 50px;
     background: rgba(104, 28, 54, 0.24);
     color: var(--lm-white);
-    font-family: inherit;
+    font-family: inherit !important;
     font-size: 15px;
     font-weight: 600;
     cursor: pointer;
@@ -949,7 +962,7 @@ body[dir="rtl"] .song-small-label {
     min-width: 125px;
     padding: 12px 22px;
     border-radius: 40px;
-    font-family: inherit;
+    font-family: inherit !important;
     font-size: 13px;
     font-weight: 600;
     cursor: pointer;

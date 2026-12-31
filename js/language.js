@@ -1,155 +1,11 @@
+
 const translations = {
   "en": {
-    "nav_about": "The idea",
-    "nav_awards": "Awards",
-    "nav_story": "Our story",
-    "nav_letter": "The letter",
-    "hero_eyebrow": "A little something, made just for you",
-    "hero_subtitle": "I love you for being you",
-    "hero_hint": "I made this website to try to show you a little of how much I love you and how much you mean to me.",
-    "hero_button": "Begin",
-    "scroll": "SCROLL TO EXPLORE",
-    "intro_eyebrow": "From my heart",
-    "intro_title": "Why I made this for you",
-    "intro_placeholder": "I wanted to make this website for you because you are special and mean so much to me. Your coming into my life changed so many things, made them sweeter, and gave them meaning. I also wanted to gather some memories and details we shared in 2026.",
-    "your_name": "Mohammed",
-    "awards_eyebrow": "Rahaf awards",
-    "awards_title": "The awards my love won this year",
-    "awards_desc": "A few awards for the most special person.",
-    "award1_label": "THE EYES AWARD",
-    "award1_title": "The most beautiful eyes",
-    "award1_text": "Your eyes are not just the most beautiful of 2026; they melt me, and I feel calm and safe when I see them. I could never fully describe their beauty.",
-    "award2_label": "THE LAUGH AWARD",
-    "award2_title": "The sweetest laugh",
-    "award2_text": "I would give anything to hear and see your laugh. No matter what happens, keep smiling; your laugh is irreplaceable.",
-    "award3_label": "THE NOTIFICATION AWARD",
-    "award3_title": "The best notification",
-    "award3_text": "Getting a notification from you feels wonderful. But when I think it is you and it turns out to be someone else, that is disappointing.",
-    "award4_label": "THE VOICE AWARD",
-    "award4_title": "The voice I wish to hear every day",
-    "award4_text": "Your voice is the one I wish I could hear saying good morning and spend the whole day listening to, in the same home. I hope that day comes.",
-    "details_eyebrow": "Every part of you",
-    "details_title": "I adore all of you",
-    "details_desc": "A few of the little details I love about you.",
-    "detail_eyes": "Your eyes",
-    "detail_smile": "Your laugh",
-    "detail_voice": "Your voice",
-    "detail_ways": "The way you speak",
-    "tap_reveal": "Tap to reveal ↗",
-    "things_eyebrow": "YOU MAY NOT EVEN NOTICE",
-    "things_title": "Things You Do Without Knowing",
-    "secret_eyebrow": "Top secret file",
-    "secret_title": "Secret information about the suspect, Rahofti",
-    "secret_desc": "A highly confidential report about the suspect.",
-    "classified": "CLASSIFIED",
-    "subject": "THE SUSPECT",
-    "known_for": "KNOWN FOR",
-    "file_known": "Kind, gentle, pure-hearted, loves sincerely, would never hurt anyone, thoughtful, aware, and most importantly, beautiful.",
-    "final_verdict": "FINAL VERDICT",
-    "verdict": "Guilty of stealing my heart.",
-    "file_verdict": "The sentence is that she becomes my wife, so I can pardon her (and yes, objections are not allowed).",
-    "evidence_button": "Reveal additional evidence",
-    "universe_eyebrow": "A few confessions",
-    "universe_title": "Choose a star. There is a message for you.",
-    "universe_desc": "Every star holds a little confession.",
-    "universe_hint": "Choose a star and see what is waiting for you.",
-    "story_eyebrow": "I could forget my name, but never these dates",
-    "story_title": "Our story and our moments",
-    "story_desc": "Dates I will never forget.",
-    "story1_title": "Our first conversation",
-    "story1_text": "That day, I could not believe you had replied. I was so happy that I knew you were okay.",
-    "story2_title": "The first confession",
-    "story2_text": "The first confession, and the first time you told me you loved me.",
-    "story3_title": "The first time I heard your voice",
-    "story3_text": "I was nervous, but your voice was even more beautiful than I imagined. I loved it before hearing it, and after I heard it, I became attached to it.",
-    "story4_date": "A DAY TO REMEMBER",
-    "story4_title": "Our first outing",
-    "story4_text": "I was very nervous, but as soon as I saw you, I felt at ease. I still cannot believe I saw you, heard your stories in your own voice, saw your eyes and your smile. I had wished to walk with you one day, and it happened. It was even more beautiful than I imagined.",
-    "eyes_eyebrow": "Through my eyes",
-    "eyes_title": "The way I see you",
-    "eyes_placeholder": "I see you as the most beautiful girl in the universe. Your eyes, laugh, way of speaking, voice, cheeks, and every feature leave me amazed. But your inside is beautiful too: your personality, feelings, heart, thoughts, and principles. I love every detail of you, even the smallest ones.",
-    "eyes_signature": "That is how I see you.",
-    "surprises_eyebrow": "Choose your surprises",
-    "surprises_title": "Every envelope hides a little story",
-    "surprises_desc": "Open the surprises one by one. There is one last secret waiting for you.",
-    "surprise1": "A letter from my heart",
-    "surprise1_hint": "There's a note inside",
-    "surprise2": "If we could turn back time",
-    "surprise2_hint": "Tap and see",
-    "surprise3": "A secret confession",
-    "surprise3_hint": "Not everything is obvious",
-    "wishes_eyebrow": "A few wishes",
-    "wishes_title": "My wishes for us",
-    "wish1": "I hope we never part, and that circumstances, pride, or distance never separate us.",
-    "wish2": "I hope we never go to sleep upset with each other, and that no disagreement lasts long.",
-    "wish3": "I hope all our years are full of laughter and comfort, and that we stand beside each other in hard days before the good ones.",
-    "wish4": "I hope these years pass safely and nothing separates us before we get married and find peace.",
-    "wish5": "I hope we both pass Tawjihi with 99 and celebrate together.",
-    "wish6": "I hope you never feel tired or upset, and that your days are always full of laughter because you deserve it.",
-    "wish7": "I hope our love never fades, and that we never change or grow tired of each other.",
-    "wish8": "I wish no one would come near you, look at you, speak about you, or even mention your name, because you are mine.",
-    "chapter_eyebrow": "A new page",
-    "chapter_title": "A new year",
-    "chapter_placeholder": "I hope the coming year is better than all the ones before it, that we never grow apart, not even for a single day, throughout this year or our entire lives, that our love never fades, not even a little, and that we never get tired of each other. I hope we get through Tawjihi safely, pass our exams, and succeed. I hope you finally get some relief from the pressure of your family and the people around you, and that all our wishes come true.",
-    "gallery_eyebrow": "Memories worth keeping",
-    "gallery_title": "A few photos",
-    "gallery_desc": "These photos are kept in my heart; you are part of them.",
-    "photo1_hint": "The most beautiful eyes, of course—my love’s eyes.",
-    "photo2_hint": "A necklace that was around my love’s neck, with a message written from her heart.",
-    "photo3_hint": "The first “I love you”.",
-    "lm_intro_eyebrow": "A QUESTION FOR YOU",
-    "lm_intro_title": "Do you know<br>how much I love you?",
-    "lm_intro_text": "Let me try to describe it...",
-    "lm_start": "Show me",
-    "lm_ending_eyebrow": "BEYOND EVERYTHING",
-    "lm_ending_title": "You know what?",
-    "lm_back": "Go back",
-    "lm_next": "Next",
-    "lm_continue": "Continue",
-    "lm_last": "One last thing",
-    "lm_restart": "Start again",
-    "lm_scene_label": "SCENE",
-    "lm_scene_titles": ["As big as the universe?", "What about the seas and oceans?", "Maybe as vast as the sky and its stars?", "Could it be as long as time?", "What about the rain?", "Do you know what the hardest thing is?"],
-    "lm_scene_texts": [
-      "As vast as these enormous spaces whose beginning and end are unknown?\nAs vast as all the galaxies, stars, and planets that have not yet been discovered?\nAs vast as all this greatness and wonder that no one can fully comprehend?\n\nYou know? No matter how big the universe is, my love for you is bigger than it and beyond any description anyone could imagine.\n\nAnd whenever I think about how vast the universe is, I wonder how one person managed to take up so much space in my heart — and that person is you.",
-      "As vast as every drop of water in them?\nAs vast as their endless waves, and depths of which not even one percent has been explored?\nAs vast as their horizons, where you can keep looking without getting tired and still not know where they end?\n\nEven the sea and the ocean, with all their calm, majesty, size, and vastness, have a shore that brings you to their end...\n\nBut every day, I find more room in my love for you. I keep trying to discover how I can express my love, and every day I feel there are still more words and feelings I want to tell you. I think they will discover the seas and oceans before I figure out how to make you understand how much I love you.",
-      "As countless as every star shining at night, and every distant light we see from years ago?\nAs beautiful as the sky filled with stars, and all the moments you spend gazing at it?\nAs countless as every time I saw the moon and got lost in thought, seeing you in it?\n\nIf I could count every star in the sky, I might reach an enormous number...\n\nBut I could never count every time you crossed my mind, or every time I smiled just because I remembered you.\n\nAnd if I told you I love you as much as every star in the sky, it still wouldn't be enough... because even the sky, with all its stars, secrets, and vastness, cannot describe how much I love you.",
-      "As long as every second I've lived?\nAs long as the days that have passed, the years I've lived, and the unknown future?\nAs long as all the time that could pass from the beginning of my life to its end?\n\nTime moves on, days change, and everything around us changes...\n\nBut there is one thing that doesn't just stay the same; on the contrary, with every day and every second, it grows even more: my love for you.\n\nAnd if I spent my entire life with you, I could never get tired of you or love you any less.",
-      "As wonderful as the feeling I get when it rains?\nAs peaceful as its sound, its smell, the beautiful sky, and the comfort I feel when it rains?\n\nYes, I love the rain, but there is no comparison between you and it. I love the feeling that comes with the rain, but I love all of you, every little detail.",
-      "No matter how hard I try to describe how much I love you, and no matter which words I choose, I feel they are too few for you.\n\nBecause some feelings are too big to be put into words, and you are all those feelings to me. I love youuu."
-    ],
-    "lm_ending_text": "You know what?\n\nAfter all these comparisons, I realized there is nothing in this world I can compare my love for you to...\n\nThe One who created the universe in all its greatness planted your love in my heart, and made something inside me grow more every day than the day before (my love for you).\n\nMy love for you is deeper than the depths of the seas and oceans, and bigger than any space you could imagine.\n\nThe sky has its moon, and you are my moon, the light that makes my days more beautiful.\n\nThe best moments of my life are the moments I spend with you, and the moments when you are there.\n\nThe feeling of rain is beautiful, but the feeling I have with you is so much more beautiful... and I hope one day you will be beside me when it rains.\n\nEverything I told you my love could match has its limits... except my love for you. It grows every day, and every day I find myself loving you more than the day before.\n\nI don't just love you...\nI adore you, I'm smitten with you, and I'm completely lost in you.\n\nAnd I choose you, every time, in every lifetime, every universe, every moment, every sky where you are my moon, and every sea where you are my peace.",
-    "song_label": "A SONG FOR YOU",
-    "song_heading": "Our Song",
-    "song_description": "There are songs I listen to and love, but this one reminds me of you the moment I hear it.",
-    "song_title": "Ghar Al Qamar",
-    "song_artist": "Ramy Sabry",
-    "song_dedication": "I know how much you love this song, and hopefully, one day, we'll play it at our wedding.",
-    "song_footer": "Some songs become memories.",
-    "letter_eyebrow": "One last thing",
-    "letter_title": "The last envelope",
-    "letter_desc": "I tried to express a little of what is in my heart, but it does not even amount to one percent.",
-    "open_letter": "Open your last letter",
-    "letter_inside": "A letter for you",
-    "letter_heading": "Rahofti",
-    "letter_placeholder": "Rahofti, if you made it this far and opened all the surprises, I want to tell you that no matter how much I write or say, there will always be so much I could not put into words. I made all of this for you, so you would have a memory from this year to return to whenever you want. And if there is one thing I want you to remember after closing the website, it is that I love you, adore you, and adore every little detail about you.",
-    "letter_sign": "I miss you so much, and I love you, my future wife.",
-    "footer_text": "To Rahofti, from Mohammed.",
-    "back_top": "Back to the beginning ↑",
-    "story0_title": "The first message",
-    "story0_text": "Our first message, before we even knew each other. The only thing I knew was that I loved you, and a lot.",
-    "surprise4": "A hidden memory",
-    "surprise5": "From the future",
-    "cipher_title": "Collect the letters and reveal the secret",
-    "cipher_hint": "Drag the hidden letters into the correct order.",
-    "cipher_success": "I LOVE YOU ❤️",
-    "cipher_reset": "Try arranging the letters again.",
-    "cipher_done": "You found the secret! ❤️",
-    "final_p1": "Rahaf, my love,",
+    "final_p1": "My love,",
 
     "final_p2": "I don't need a special occasion to tell you how much I love you, how much I adore every little detail about you, and how precious you are to my heart. Let me start with your beauty.",
 
-    "final_p3": "First, your eyes. Ohhh, your eyes! Whenever I look at them, I feel like I'm about to faint from the magic they hold. Your eyes are breathtaking, their color seems to change every minute, and every shade is more beautiful than the last. And there's something about the way they make me feel, their warmth. I still remember the very first time I looked into them. From that very moment, you managed to make me fall for you. I became obsessed with you, completely addicted to you. No matter how much I say, I could never express just how deeply I'm in love with your eyes and how much I adore them.",
+    "final_p3": "First, your eyes. Ohhh, your eyes! Whenever I look at them, I feel like I'm about to faint from the magic they hold. Your eyes are breathtaking, their color seems to change every minute, and every shade is more beautiful than the last. And there's something about the way they make me feel, their warmth. I still remember the very first time I looked into them. From that very moment, you managed to make me fall for you. I became obsessed with you, completely addicted to you. No matter how much I say, I could never describe just how deeply I'm in love with your eyes and how much I adore them.",
 
     "final_p4": "And what about your laugh, the one that makes me forget all my worries? The moment I hear it, I stop paying attention to anyone or anything else. And when I see you laughing, I just find myself staring at you, thinking about how beautiful your laugh is and how much more beautiful you are when you smile. Keep laughing. I love your laugh.",
 
@@ -157,7 +13,7 @@ const translations = {
 
     "final_p6": "And how much I love your voice. Whenever I hear it, it's as if I've entered a world where there's no one but you and me. I don't know if I've told you this before, but your voice makes me feel so relaxed that I actually get sleepy when I hear it. I'll never get enough of it. And yes, I also love the way you say my name. It feels so special and beautiful when you say it. Maybe my name is just an ordinary name, but it's only because you're the one saying it that it sounds so beautiful.",
 
-    "final_p7": "From the very first time I saw you, you went straight into my heart. I kept trying to convince myself that it was just admiration, but I couldn't. Eventually, I realized how deeply I had fallen for you and every little detail about you. I could keep talking from now until the end of my life and still never finish. I'll never get enough of you, your little details, your voice, your eyes, or your laugh.",
+    "final_p7": "From the very first time I saw you, you went straight into my heart. I kept trying to convince myself that it was just admiration, but I couldn't. Eventually, I accepted the truth: I'm completely in love with you and every little detail about you. I could keep talking from now until the end of my life and still never finish. I'll never get enough of you, your little details, your voice, your eyes, or your laugh.",
 
     "final_p8": "And let me tell you about the beauty of your soul. Before we even started talking, I already liked you because you were beautiful, calm, respectful, and someone who stayed away from unnecessary drama. All of that was clear about you. But after we started talking, I discovered just how beautiful your soul is and how much more beautiful your heart is. You're mature, understanding, someone who loves sincerely and from the heart, incredibly sensitive, gentle-hearted, pure-hearted, and honest. That's why I fell for you even more. No, it's not just that I love you. I've become completely smitten with you.",
 
@@ -165,14 +21,11 @@ const translations = {
 
     "final_p10": "May God always protect you for me. May you never get sick or tired, and may you always be comfortable and happy. May He protect you from everyone's eyes, words, and actions.",
 
-    "final_p11": "I'm always missing you. Even when you were right beside me, I still missed you. I miss your voice, and by the way, I never forget a single thing between us.",
+    "final_p11": "I'm always missing you. Even when you were right beside me, I still missed you. I miss your voice, and by the way, I never forget a single moment we shared.",
 
-    "final_p12": "I MISS YOU SOOOOO MUCH, AND I LOVE YOU, MY WIFE.",
-
-    "letter6": "The final message",
-    "letter6_hint": "There is one last message waiting for you",
-    "letter6_text": "Rahofti, if you made it this far and opened all the surprises, I want to tell you that no matter how much I write or say, there will always be so much I could not put into words. I made all of this for you, so you would have a memory from this year to return to whenever you want. And if there is one thing I want you to remember after closing the website, it is that I love you, adore you, and adore every little detail about you."
+    "final_p12": "I MISS YOU SOOOOO MUCH, AND I LOVE YOU, MY WIFE. 💋💋💋🫂🫂🫂"
   },
+
   "ar": {
     "nav_about": "الفكرة",
     "nav_awards": "الجوائز",
@@ -315,18 +168,20 @@ const translations = {
     "cipher_success": "بحبك ❤️",
     "cipher_reset": "جربي ترتيب الحروف مرة ثانية.",
     "cipher_done": "عرفتي السر! ❤️",
-    "final_p1": "رهف يعمري انا",
+
+    "final_p1": "يعمري انا",
     "final_p2": "مش محتاج مناسبه عشان اقولك قديه بحبك وقديه بعشق تفاصيلك وقديه انتي غاليه على قلبي خليني ابدا بجمالك",
-    "final_p3": "اول اشي عيونك اخخخخخ من عيونك لما اشوفهم بحس هيغمى علي من هالسحر الي فيهم ولا نظراتك بيموتو ولا لونهم الي كل دقيقه لون وكل لون احلى من التاني ولا احساسهم ودفاهم لسه ذاكر اول نظره ومن اول نظره قدرتي توقعيني صرت مهووس فيكي ومدمنك قد ما احكي مش هقدر اوصلك قديه انا ذاااايب فيهم وبعشقهم",
+    "final_p3": "اول اشي عيونك اخخخخخ من عيونك لما اشوفهم بحس هيغمى علي من هالسحر الي فيهم ولا نظراتك بيموتو ولا لونهم الي كل دقيقه لون وكل لون احلى من التاني ولا احساسهم ودفاهم لسه ذاكر اول نظره ومن اول نظره قدرتي توقعيني صرت مهووس فيكي ومدمنك قد ما احكي مش هقدر اوصفلك قديه انا ذاااايب فيهم وبعشقهم",
     "final_p4": "احكيلك عن ضحكتك الي بتنسيني همومي ومجرد ما اسمعها ببطل مركز مع حد غير ضحكتك ولما اشوفها بضل صافن فيها وبحكي قديه حلوه وقديه انتي احلى لما تضحكي ضلك اضحكي بحب ضحكتك",
     "final_p5": "احكيلك عن ملامحك البريئه والناعمه كانك ملاك نازل من الجنه مين ما يشوفك يقولك قديه حلوه بس ولا واحد فيهم شايفك زي ما انا شايفك ولا احكيلك لما تخجلي كيف بيصير وجهك احمر وضحكتك معبيه وجهك حرفيا ومش مبالغه والله ما شفت احلى منك ولا هشوف",
-    "final_p6": "احكيلك قديه بحب صوتك لما اسمعه كاني دخلت لعالم فش فيه غيري انا وانتي مش عارف اذا قلتلك قبل هيك بس لما اسمع صوتك بنعس من كتر ما انا مرتاح ومستحيل اشبع منه واه بحب صوتك كمان لا تحكي اسمي بحس انه مميز وحلو لاول مره او لا هو عادي بس عشان انتي الي حكيتيه بصوتك طلع حلو",
-    "final_p7": "من اول ما شفتك دخلتي قلبي على طول كنت بحاول اقنع حالي انه اعجاب بس مقدرتش بالاخر اقتنعت اني ذايب فيكي وبتفاصيلك لو ضليت احكي من هان لاخر العمر مش هخلص مستحيل اشبع منك ولا من تفاصيلك ولا صوتك ولا عينيكي ولا ضحكتك",
+    "final_p6": "احكيلك قديه بحب صوتك لما اسمعه كاني دخلت لعالم فش فيه غيري انا وانتي مش عارف اذا قلتلك قبل هيك بس لما اسمع صوتك بنعس من كتر ما انا مرتاح ومستحيل اشبع منه واه بحب صوتك كمان لما تحكي اسمي بحس انه مميز وحلو لاول مره او لا هو عادي بس عشان انتي الي حكيتيه بصوتك طلع حلو",
+    "final_p7": "من اول ما شفتك دخلتي قلبي على طول كنت بحاول اقنع حالي انه اعجاب بس مقدرتش بالاخر تقبلت الحقيقه اني ذايب فيكي وبتفاصيلك لو ضليت احكي من هان لاخر العمر مش هخلص مستحيل اشبع منك ولا من تفاصيلك ولا صوتك ولا عينيكي ولا ضحكتك",
     "final_p8": "اقولك عن جمال روحك قبل ما نتكلم كنت بحبك عشانك حلوه وهاديه ومحترمه وملكيش فالقصص كان باين عليكي كل اشي بس بعد ما حكينا اكتشفت قديه روحك حلوه وقلبك احلى تفكيرك واعيه وفاهمه بتحبي من قلبك بجد وحساسه كتييير وقلبك رقيق وابيض و صادقه ف حبيتك بزياده لا مش بس حبيتك هيك صرت مغرم فيكي",
     "final_p9": "واقولك بحبك اكتر من حالي اكتر من اي حد في حياتي ومستحيل احب غيرك ولا يدخل قلبي حد غيرك ولا اتطلع لحد غيرك ومستحيل انتي تطلعي منه هضل احبك لاخر يوم في عمري لو شو ما صار ومستحيل يقل ولا امل منك بالعكس هيزيد اكتر واكتر بس برضه اعرفي اني بغاااار وكتير بغار من اي حد واي اشي بموت اصلا لما حد غيري يشوفك ولا يتطلع بعيونك ولا يمدحك او يتغزل فيكي عارف غباء وغلط بس مش بايدي بغار حتى من امك وابوكي ولك بموت مش بس بغار بغار من بيبي لسه مولود من بنت من ولد من كبير من صغير من قريب من غريب من صاحب من عدو من اي حد اصلا هغار عليكي من ولادنا مرات بفكر وبغار بس ف قد ما اقولك بغار ما بتكفي وبتمنى تفهمي غيرتي انها مش تحكم بالعكس خايف عليكي وبحميكي من كلام الناس وعيونهم وفي اشياء بقولك عنها عارف صعب تغيريها بس مش هقعد طول الوقت اقولك شو بيضايقني عشان انتي عارفه كويس وكتر الكلام بحس بينزهق و بديش تغيري اشي عشاني بدي يكون قناعه من جواكي وتكوني مبسوطه وانتي بتغيريه",
     "final_p10": "الله يحميلي اياكي وما تتعبي في يوم وتضلك مرتاحه ومبسوطه ويحميكي من عيون الكل وكلامهم وافعالهم",
-    "final_p11": "انا طول الوقت مشتاقلك حتى لما كنتي جمبي كنت مشتاقلك ومشتاق لصوتك وعفكره بنساش ولا اشي بينا",
-    "final_p12": "مشتااااقلك وبحبك يمرتيي",
+    "final_p11": "انا طول الوقت مشتاقلك حتى لما كنتي جمبي كنت مشتاقلك ومشتاق لصوتك وعفكره بنساش ولا لحظه بينا",
+    "final_p12": "مشتااااقلك وبحبك يمرتيي💋💋💋🫂🫂🫂",
+
     "story0_title": "أول رسالة",
     "story0_text": "اول رساله بينا وما كنا عارفين بعض لسه بس الاشي الوحيد الي كنت عارفه اني بحبكك وكتير",
     "surprise4": "ذكرى مخبّاية",
@@ -336,25 +191,79 @@ const translations = {
     "letter6_text": "رهوفتي، إذا وصلتي لهان وفتحتي كل المفاجآت، بدي أحكيلك إنه مهما كتبت وحكيت، حيضل في كلام كثير ما قدرت أوصله. عملت كل هاد عشانك، عشان تكون عندك ذكرى من هالسنة ترجعي إلها وقت ما بدك. وإذا في إشي واحد بدي يضل ببالك بعد ما تسكري الموقع، فهو إني بحبك وبعشقك، وبعشق كل تفصيل فيكي"
   }
 };
+
 let currentLanguage = localStorage.getItem('rahaf-language') || 'ar';
+
 function applyLanguage(lang) {
-  currentLanguage = lang; localStorage.setItem('rahaf-language', lang);
-  document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  currentLanguage = lang;
+  localStorage.setItem('rahaf-language', lang);
+
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
   document.body.dir = lang === 'ar' ? 'rtl' : 'ltr';
+
   const loveSection = document.getElementById('love-measure');
-  if (loveSection) loveSection.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  if (loveSection) {
+    loveSection.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  }
+
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.dataset.i18n;
+
     if (translations[lang][key] !== undefined) {
-      if (key === 'lm_intro_title') el.innerHTML = translations[lang][key];
-      else el.textContent = translations[lang][key];
+      if (key === 'lm_intro_title') {
+        el.innerHTML = translations[lang][key];
+      } else {
+        el.textContent = translations[lang][key];
+      }
     }
   });
-  document.dispatchEvent(new CustomEvent('rahaf:languageChanged', { detail: { language: lang } }));
-  const success = document.getElementById('cipherSuccess'); if (success && !success.hidden) success.textContent = translations[lang].cipher_success;
-  const hint = document.getElementById('cipherHint'); if (hint && hint.dataset.i18n && translations[lang][hint.dataset.i18n]) hint.textContent = translations[lang][hint.dataset.i18n];
-  const env = document.getElementById('finalEnvelope'); if (env && !env.disabled) env.querySelector('.envelope-label').textContent = translations[lang].open_letter;
-  const btn = document.getElementById('languageToggle'); if (btn) btn.textContent = lang === 'en' ? 'عربي' : 'English';
-  document.title = lang === 'ar' ? 'رهف — بحبك عشانك انتي' : 'RAHAF — I Love You for Being You';
+
+  document.dispatchEvent(
+    new CustomEvent('rahaf:languageChanged', {
+      detail: { language: lang }
+    })
+  );
+
+  const success = document.getElementById('cipherSuccess');
+
+  if (success && !success.hidden) {
+    success.textContent = translations[lang].cipher_success;
+  }
+
+  const hint = document.getElementById('cipherHint');
+
+  if (
+    hint &&
+    hint.dataset.i18n &&
+    translations[lang][hint.dataset.i18n]
+  ) {
+    hint.textContent = translations[lang][hint.dataset.i18n];
+  }
+
+  const env = document.getElementById('finalEnvelope');
+
+  if (env && !env.disabled) {
+    env.querySelector('.envelope-label').textContent =
+      translations[lang].open_letter;
+  }
+
+  const btn = document.getElementById('languageToggle');
+
+  if (btn) {
+    btn.textContent = lang === 'en' ? 'عربي' : 'English';
+  }
+
+  document.title =
+    lang === 'ar'
+      ? 'رهف — بحبك عشانك انتي'
+      : 'RAHAF — I Love You for Being You';
 }
-document.addEventListener('DOMContentLoaded', () => { applyLanguage(currentLanguage); document.getElementById('languageToggle')?.addEventListener('click', () => applyLanguage(currentLanguage === 'en' ? 'ar' : 'en')) });
+
+document.addEventListener('DOMContentLoaded', () => {
+  applyLanguage(currentLanguage);
+
+  document.getElementById('languageToggle')?.addEventListener('click', () => {
+    applyLanguage(currentLanguage === 'en' ? 'ar' : 'en');
+  });
+});
