@@ -97,7 +97,7 @@ const durationText = document.getElementById("songDuration");
 
 if (audio && playBtn && progress) {
 
-    const startAt = 139;
+    const startAt = 140;
 
     audio.addEventListener("loadedmetadata", () => {
         audio.currentTime = Math.min(startAt, audio.duration);
